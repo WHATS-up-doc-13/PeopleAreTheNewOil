@@ -1,0 +1,4 @@
+{
+"Raw_results" : [ "Name1": {"Question": str, "Answer": str }, "Name2": {"Question": str, "Answer": str }, ...    ],
+"Processed_results" : [ "Name1": {"Result": str }, "Name2": {"Result": str }, ...    ],
+}
